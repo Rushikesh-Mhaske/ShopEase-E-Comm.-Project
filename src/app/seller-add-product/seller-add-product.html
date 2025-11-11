@@ -1,0 +1,14 @@
+<div class="add-product">
+    <h1>Add New Product</h1>
+<p class="p_msg">{{addProductMessage}}</p>
+    <form #addProduct="ngForm" (ngSubmit)="submit(addProduct.value)"
+    class="common-form">
+<input class="form-input" type="text" name="name" ngModel placeholder="Enter Product Name" autocomplete="name"/>
+<input class="form-input" type="text" name="price" ngModel placeholder="Enter Product Price" autocomplete="price"/>
+ <input class="form-input" type="text" name="color" ngModel placeholder="Enter Product color" autocomplete="color"/> 
+<input class="form-input" type="text" name="category" ngModel placeholder="Enter Product Category" autocomplete="category"/> 
+<textarea class="form-input" type="text" name="description" ngModel placeholder="Enter Product Description" ></textarea>
+<input class="form-input" type="text" name="image" ngModel placeholder="Enter Product Image url" /> 
+<button class="form-button" >Add Product</button>
+</form>
+</div>

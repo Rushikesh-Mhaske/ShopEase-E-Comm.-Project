@@ -1,0 +1,191 @@
+{
+  "seller": [
+    {
+      "id": "3440",
+      "name": "rushi mhaske",
+      "email": "abc@gmain.com",
+      "password": "abc@528"
+    },
+    {
+      "id": "a452",
+      "name": "mayur mhaske",
+      "email": "abc@gmain.com",
+      "password": "abc@528"
+    },
+    {
+      "id": "afbd",
+      "name": "Pravin",
+      "password": "Ghayal@123",
+      "email": "golu@gmail.com"
+    },
+    {
+      "id": "3abd",
+      "name": "Ketan",
+      "password": "Pass@123",
+      "email": "golu@gmail.com"
+    },
+    {
+      "id": "21f9",
+      "name": "Pratik",
+      "password": "Pass@123",
+      "email": "pratik@gmail.com"
+    },
+    {
+      "id": "5abc",
+      "name": "sakshi",
+      "password": "sakshi@123",
+      "email": "sakshi@gmail.com"
+    },
+    {
+      "id": "3c8b",
+      "name": "Priyanka",
+      "password": "ABC@123",
+      "email": "priyanka@gmail.com"
+    },
+    {
+      "id": "1ee6",
+      "name": "Kriti",
+      "email": "kriti@gmail.com",
+      "password": "kriti@123"
+    },
+    {
+      "id": "4ce5",
+      "name": "",
+      "email": "",
+      "password": ""
+    },
+    {
+      "id": "a436",
+      "name": "Sathak",
+      "email": "dcdf",
+      "password": "fcef"
+    },
+    {
+      "id": "bb28",
+      "name": "rushi mhaske",
+      "email": "dcrvrvrv",
+      "password": "rvrvrv"
+    }
+  ],
+  "products": [
+    {
+      "name": "Iphone17",
+      "price": "100000",
+      "color": "Green",
+      "category": "mobile",
+      "description": "Good Product",
+      "image": "https://m-cdn.phonearena.com/images/hubs/5214-image/Screenshot-2025-09-09-at-21.27.45.webp",
+      "id": "1"
+    },
+    {
+      "name": "motorola",
+      "price": "200000",
+      "color": "blue",
+      "category": "mobile",
+      "description": "good",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3DiwuWHcUAdrExY_SBoTrhmJ60_WW91zFBA&s",
+      "id": "2"
+    },
+    {
+      "id": "9281",
+      "name": "Puma shoes",
+      "price": "2000",
+      "color": "black",
+      "category": "shoes",
+      "description": "Best",
+      "image": "https://5.imimg.com/data5/LZ/IG/NY/SELLER-91887504/puma-mens-shoes-500x500.jpeg"
+    },
+    {
+      "id": "6722",
+      "name": "Puma t-shirt",
+      "price": "5000",
+      "color": "black",
+      "category": "T-shirt",
+      "description": "Best",
+      "image": "https://images.puma.net/images/680641/01/mod01/fnd/IND/w/800/h/800/"
+    },
+    {
+      "id": "974a",
+      "name": "Shirt",
+      "price": "2500",
+      "color": "Navy blue",
+      "category": "Shirt",
+      "description": "Best fabric",
+      "image": "https://5.imimg.com/data5/SELLER/Default/2021/9/IC/ZG/LC/138056956/whatsapp-image-2021-09-23-at-10-13-59-am-500x500.jpeg"
+    },
+    {
+      "id": "386f",
+      "name": "sunglasses",
+      "price": "2500",
+      "color": "Black",
+      "category": "LensKart",
+      "description": "Avoiding sun rays",
+      "image": "https://static5.lenskart.com/media/catalog/product/pro/1/thumbnail/480x480/9df78eab33525d08d6e5fb8d27136e95//v/i/Gold-Black-Full-Rim-Geometric-Vincent-Chase-LIVEWIRE-VC-S14506-C2-Polarized-Sunglasses_G_7270.jpg"
+    },
+    {
+      "id": "cc55",
+      "name": "Fastrack Watch",
+      "price": "5000",
+      "color": "Silver",
+      "category": "Fastrack",
+      "description": "Waterproof and Long-lasting power",
+      "image": "https://images-cdn.ubuy.co.in/634f4817090b78459268a026-fastrack-men-39-s-casual-wrist.jpg"
+    },
+    {
+      "id": "07ea",
+      "name": "WildCraft Bags",
+      "price": "8000",
+      "color": "Black",
+      "category": "Wildcraft",
+      "description": "Comfortable",
+      "image": "https://wildcraft.com/media/catalog/product/1/_/1_3236_27.jpg?auto=webp&format=pjpg&width=370&height=375&fit=cover"
+    }
+  ],
+  "users": [
+    {
+      "id": "dc29",
+      "name": "Akash",
+      "email": "akash@gmail.com",
+      "pass": "akash@123"
+    },
+    {
+      "id": "533b",
+      "name": "Shekhar",
+      "email": "shekhar@gmail.com",
+      "pass": "shekhar@123"
+    },
+    {
+      "id": "6b2d",
+      "name": "Amar",
+      "email": "amar@gmail.com",
+      "pass": "amar@123"
+    }
+  ],
+  "cart": [],
+  "orders": [
+    {
+      "id": "e2b8",
+      "email": "sakshi@gmail.com",
+      "address": "Beed Ahamadnagar Highway",
+      "contact": "effrg",
+      "totalPrice": 10100,
+      "userId": "dc29"
+    },
+    {
+      "id": "74e6",
+      "email": "rushikeshmhaske5455@gmail.com",
+      "address": "Nagar Beed highway",
+      "contact": "cwcsw",
+      "totalPrice": 10100,
+      "userId": "dc29"
+    },
+    {
+      "id": "7b11",
+      "email": "sarthak@gmail.com",
+      "address": "Beed Ahamadnagar Highway",
+      "contact": "843824784",
+      "totalPrice": 10100,
+      "userId": "dc29"
+    }
+  ]
+}
